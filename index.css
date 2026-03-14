@@ -6,10 +6,9 @@ font-family:Arial;
 }
 
 /* HERO */
-
 .hero{
 height:100vh;
-background-image:url("images/Home-Background.jpg");
+background-image: url("images/Home_Background.jpg");
 background-size:cover;
 background-position:center;
 display:flex;
@@ -52,37 +51,38 @@ header{
 display:flex;
 justify-content:space-between;
 align-items:center;
-padding:20px 60px;
-background:#1e293b;
-color:white;
-position:sticky;
-top:0;
-z-index:1000;
-transition:0.3s;
-}
-
-header.scrolled{
-background:#0f172a;
-box-shadow:0 4px 10px rgba(0,0,0,0.2);
+padding:10px 40px;
+background:#1e3a8a;
 }
 
 .logo{
 display:flex;
 align-items:center;
+gap:10px;
+color:rgb(26, 25, 25);
 }
 
 .logo img{
-width:40px;
-margin-right:10px;
+width:50px;
+height:50px;
+border-radius:50%;
 }
 
-nav a{
-margin-left:25px;
-color:white;
+.nav-buttons a{
 text-decoration:none;
-font-size:18px;
+margin-left:15px;
+padding:8px 18px;
+background:white;
+color:#1e3a8a;
+border-radius:6px;
+font-weight:bold;
+transition:0.3s;
 }
 
+.nav-buttons a:hover{
+background:#a2cff4;
+color:black;
+}
 
 
 /* SECTIONS */
